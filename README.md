@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.abduldev.co"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1200&color=1D4ED8&center=true&vCenter=true&width=900&height=60&lines=Senior+AI+Engineer;Forward+Deployed+Engineer;Full-stack%2C+cloud+and+DevOps;Security%2C+SOC+2+and+HIPAA+preparation" alt="Senior AI Engineer, Forward Deployed Engineer, full-stack, cloud, DevOps and security" /></a>
+  <a href="https://www.abduldev.co"><img src="https://www.abduldev.co/github/banner.svg" width="100%" alt="Abdul Rehman, Senior AI Engineer. Full-stack, cloud, security and AI. 8+ years, 95+ projects." /></a>
 </p>
 
 # Hi, I'm Abdul Rehman
@@ -10,35 +10,7 @@ I build software end to end: the front end, the back end, the cloud it runs on a
 
 [Website](https://www.abduldev.co) · [LinkedIn](https://www.linkedin.com/in/ardev) · [Book a 15-minute call](https://calendly.com/abduldev/15-minute-meeting) · [contact@abduldev.co](mailto:contact@abduldev.co)
 
-## What I do
-
-| | |
-|---|---|
-| **Front end** | React, Next.js, Vue and TypeScript. Dashboards, design systems, drag-and-drop editors, browser extensions, Core Web Vitals |
-| **Back end** | Python, FastAPI, Django and Node.js. APIs, microservices, data models, background jobs, payments and integrations |
-| **Cloud and DevOps** | AWS, Google Cloud, Azure, Docker and Kubernetes. CI/CD, releases without downtime, load testing, monitoring |
-| **Security and compliance** | SOC 2 and HIPAA preparation, access control, encryption, audit logs, secrets, cloud hardening |
-| **AI engineering** | Agents, multi-agent pipelines, RAG, MCP, evaluation, guardrails, voice |
-| **Forward deployed** | I join a team, learn the problem where it happens, ship into production and hand it over |
-
 ## Selected work
-
-**[TeamAI](https://www.abduldev.co/work/teamai)**: multi-agent platform where companies build their own agents. I led the AI team.
-- Orchestration engine that picks the next agent and passes results between them
-- No-code builder, shared knowledge base, separate workspaces and permissions per customer
-- OpenAI, Anthropic and Google models behind one interface, chosen per step
-- `React` `Node.js` `Python` `FastAPI` `CrewAI` `Composio` `PostgreSQL` `Kubernetes` `AWS`
-
-**[Maya Knows](https://www.abduldev.co/work/maya-knows)**: enterprise RAG assistant with a visual workflow builder.
-- Semantic search across documents and connected tools, answered in chat
-- Workflow canvas in plain JavaScript, no diagram library: topological sort for run order, parallel steps, cycle detection while you draw
-- Block config in PostgreSQL JSONB, connections in their own indexed table, state saved between steps
-- `JavaScript` `React` `Python` `FastAPI` `LangChain` `PostgreSQL` `AWS`
-
-**[PromptimizeAI](https://www.abduldev.co/work/promptimizeai)**: browser extension that improves a prompt in one click.
-- Runs inside ChatGPT, Claude and Gemini, and writes the result back into the same text field
-- Saved variables, shared prompt library, single sign-on, usage reports
-- `JavaScript` `Chrome Extension API` `OpenAI` `Claude` `Gemini`
 
 **[Operations platform for a contractor franchise](https://www.abduldev.co/work/custom-crm-automation)**: construction and waterproofing companies.
 - **$750K+ in leads and customers** within 4 to 6 months, alongside a new marketing strategy
@@ -52,6 +24,23 @@ I build software end to end: the front end, the back end, the cloud it runs on a
 - Live tool calls to Jane App, Cliniko and ChiroTouch, with transfer to a person when needed
 - `Python` `Retell` `Vapi` `ElevenLabs` `Twilio`
 
+**[Maya Knows](https://www.abduldev.co/work/maya-knows)**: enterprise RAG assistant with a visual workflow builder.
+- Semantic search across documents and connected tools, answered in chat
+- Workflow canvas in plain JavaScript, no diagram library: topological sort for run order, parallel steps, cycle detection while you draw
+- Block config in PostgreSQL JSONB, connections in their own indexed table, state saved between steps
+- `JavaScript` `React` `Python` `FastAPI` `LangChain` `PostgreSQL` `AWS`
+
+**[PromptimizeAI](https://www.abduldev.co/work/promptimizeai)**: browser extension that improves a prompt in one click.
+- Runs inside ChatGPT, Claude and Gemini, and writes the result back into the same text field
+- Saved variables, shared prompt library, single sign-on, usage reports
+- `JavaScript` `Chrome Extension API` `OpenAI` `Claude` `Gemini`
+
+**[TeamAI](https://www.abduldev.co/work/teamai)**: multi-agent platform where companies build their own agents. I led the AI team.
+- Orchestration engine that picks the next agent and passes results between them
+- No-code builder, shared knowledge base, separate workspaces and permissions per customer
+- OpenAI, Anthropic and Google models behind one interface, chosen per step
+- `React` `Node.js` `Python` `FastAPI` `CrewAI` `Composio` `PostgreSQL` `Kubernetes` `AWS`
+
 ## Numbers
 
 - **$3.7M** raised by AI products I worked on
@@ -59,27 +48,19 @@ I build software end to end: the front end, the back end, the cloud it runs on a
 - **30% faster** back ends after a move to microservices I led
 - **60+ client projects** before that: fintech, e-commerce, real estate, music and healthcare
 
-## How I ship
-
-```mermaid
-flowchart LR
-  A[Change] --> B[Tests and checks]
-  B --> C[AI review]
-  C --> D[I review it]
-  D --> E[Deploy]
-  E --> F[Monitor]
-  F -. something looks wrong .-> G[Roll back]
-```
-
 ## Stack
 
-**Front end**
+**AI and agents**
 
-![React, Next.js, Vue, TypeScript, JavaScript, Tailwind CSS, Bootstrap, HTML, CSS](https://skillicons.dev/icons?i=react,nextjs,vue,ts,js,tailwind,bootstrap,html,css)
+![OpenAI, Claude, Gemini, LangChain, LangGraph, CrewAI, MCP, ElevenLabs, LiveKit, n8n](https://www.abduldev.co/github/ai-tools.svg)
 
 **Back end and data**
 
 ![Python, FastAPI, Django, Flask, Node.js, PostgreSQL, MySQL, MongoDB, Redis, DynamoDB](https://skillicons.dev/icons?i=python,fastapi,django,flask,nodejs,postgres,mysql,mongodb,redis,dynamodb)
+
+**Front end**
+
+![React, Next.js, Vue, TypeScript, JavaScript, Tailwind CSS, Bootstrap, HTML, CSS](https://skillicons.dev/icons?i=react,nextjs,vue,ts,js,tailwind,bootstrap,html,css)
 
 **Cloud, DevOps and testing**
 
@@ -89,8 +70,9 @@ flowchart LR
 |---|---|
 | **AI and agents** | OpenAI, Claude, Gemini, LangChain, LangGraph, CrewAI, Composio, MCP, Pinecone, Chroma |
 | **Voice** | LiveKit, Retell, Vapi, ElevenLabs, Twilio, Whisper |
-| **Payments and APIs** | Stripe, PayPal, Shopify, Sumsub, HubSpot, SendGrid |
 | **Automation** | n8n, GoHighLevel, Make, Playwright, Selenium, Scrapy |
+| **Payments and APIs** | Stripe, PayPal, Shopify, Sumsub, HubSpot, SendGrid |
+| **Security and compliance** | OAuth, JWT, role-based access, encryption, audit logs, SOC 2 and HIPAA preparation |
 | **Testing** | Pytest, Cypress, Locust, JMeter |
 
 Certificates: LangChain, Google Responsible AI, Google Generative AI and CrewAI.
