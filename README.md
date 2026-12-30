@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.abduldev.co"><img src="https://www.abduldev.co/github/banner.svg" width="100%" alt="Abdul Rehman, Senior AI Engineer. Full-stack, cloud, security and AI. 8+ years, 95+ projects." /></a>
+  <a href="https://www.abduldev.co"><img src="./banner.svg" width="100%" alt="Abdul Rehman, Senior AI Engineer. Full-stack, cloud, security and AI. 8+ years, 95+ projects." /></a>
 </p>
 
 # Hi, I'm Abdul Rehman
@@ -52,7 +52,7 @@ I build software end to end: the front end, the back end, the cloud it runs on a
 
 **AI and agents**
 
-![OpenAI, Claude, Gemini, LangChain, LangGraph, CrewAI, MCP, ElevenLabs, LiveKit, n8n](https://www.abduldev.co/github/ai-tools.svg)
+![OpenAI, Claude, Gemini, LangChain, LangGraph, CrewAI, MCP, ElevenLabs, LiveKit, n8n](./ai-tools.svg)
 
 **Back end and data**
 
